@@ -3,4 +3,4 @@ We are aiming to create a web app for the open source community to use as a tool
 Please see https://github.com/bsdlabs/matchmaker/blob/master/Features.txt for initial list of features that we came up with to implement for the matchmaker app.
 
 Contact:
-#matchmaker on Freenode (piercedwater)
+#matchmaker on Freenode
