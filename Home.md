@@ -2,5 +2,5 @@ We are aiming to create a web app for the open source community to use as a tool
 
 Please see https://github.com/bsdlabs/matchmaker/blob/master/Features.txt for initial list of features that we came up with to implement for the matchmaker app.
 
-Contact:
+[Contact](https://github.com/bsdlabs/matchmaker/wiki/How-the-*&%23%5E%23*-do-I-get-a-hold-of-you-all%3F%3F):<br>
 #matchmaker on Freenode
