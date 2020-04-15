@@ -1,1 +1,1 @@
-[To Do](https://github.com/bsdlabs/matchmaker/wiki/To-Do:-Matchmaker)
+[Get Involved](https://github.com/bsdlabs/matchmaker/wiki/Proposed-Ideas-&-Features)
