@@ -11,3 +11,4 @@ It would be nice to have some input from the open source community, particularly
 8. Slideshow of jobs/needs with some basic interaction as the slideshow is happening
 9. User can type in a specific code (language) to narrow results for jobs/needs
 10. A headline streamer of needed now projects & when you click one of them, it sends the user info
+11. [Feather Icons](https://feathericons.com/)
