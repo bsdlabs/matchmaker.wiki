@@ -1,0 +1,1 @@
+It would be nice to have some input from the open source community, particularly the FreeBSD sector, to see if these features are something that are viable in the webapp. The goal is to create an app that helps open source companies match people's skills with their immediate and long-term needs.
