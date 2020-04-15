@@ -1,0 +1,1 @@
+Currently we are available on [Freenode](https://freenode.net/) IRC server in #matchmaker.
