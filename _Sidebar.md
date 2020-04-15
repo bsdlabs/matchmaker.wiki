@@ -1,2 +1,2 @@
-* Purpose <br>
-*[To Do](http://github.com)
+Purpose <br>
+[To Do](http://github.com)
