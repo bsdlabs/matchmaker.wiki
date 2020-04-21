@@ -2,13 +2,13 @@ It would be nice to have some input from the open source community, particularly
 
 **Proposed Features**:
 1. Have the option in the app to connect with LinkedIn's Reputation APIs
-2. SMS module that returns matching jobs/needs based on user's skills as texted (maybe have predefined commands?)
-3. Every time a new job/need is added, the app tweets with a bsdlabs account and/or e-mails with short description to those that have signed up
-4. Input field that updates jobs/needs as the user types (a la Google Search)
-5. Word cloud with switches (HTML) to turn on/off needs/jobs
-6. Interactive bot that responds to specific commands and lists jobs/needs
-7. A bookmark-style menu of shortcuts to jobs/needs with most needed at the top (stylized)
-8. Slideshow of jobs/needs with some basic interaction as the slideshow is happening
-9. User can type in a specific code (language) to narrow results for jobs/needs
+2. SMS module that returns matching areas of contribution based on user's skills as texted (maybe have predefined commands?)
+3. Every time a new area of contribution is added, the app tweets with a bsdlabs account and/or e-mails with short description to those that have signed up
+4. Input field that updates the needed contributions as the user types (a la Google Search)
+5. Word cloud with switches (HTML) to turn on/off (possibly click on words in the word cloud instead?)
+6. Interactive bot that responds to specific commands and lists contribution needs
+7. A bookmark-style menu of shortcuts to contribution needs, with most needed at the top (stylized)
+8. Slideshow with areas of contributions we're looking for with some basic interaction as the slideshow is happening
+9. User can type in a specific code (language) to narrow results
 10. A headline streamer of needed now projects & when you click one of them, it sends the user info
 11. [Feather Icons](https://feathericons.com/)
